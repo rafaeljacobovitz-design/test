@@ -1,3 +1,4 @@
 hi
 hello!
 goodbye!
+hello
