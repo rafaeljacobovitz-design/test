@@ -1,0 +1,1 @@
+Enterprise Git attribution QA: verified non-CCA GitHub plugin.
